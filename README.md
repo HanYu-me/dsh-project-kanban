@@ -165,7 +165,7 @@ dsh plugin --profile web add github:HanYu-me/dsh-project-kanban
 # 桌面版：dsh plugin --profile desktop add github:HanYu-me/dsh-project-kanban
 ```
 
-需要 dsh `>= 0.2.0-rc.1 < 0.3.0`。装好后重启 dsh。也可以从 [Releases](https://github.com/HanYu-me/dsh-project-kanban/releases) 下载预构建的 `dsh-project-kanban.tgz`。
+需要 dsh `>= 0.2.0-rc.1 < 0.4.0`（在 0.3.0-rc.4 上检查过）。装好后重启 dsh。也可以从 [Releases](https://github.com/HanYu-me/dsh-project-kanban/releases) 下载预构建的 `dsh-project-kanban.tgz`。
 
 ## 许可
 
